@@ -30,6 +30,7 @@ Utterlane for Android is the stable release. Utterlane Desktop is public and pub
 
 - [Download the latest Android release](https://github.com/Utterlane/Utterlane/releases/latest)
 - [Download the Utterlane Desktop Windows preview](https://github.com/Utterlane/Utterlane-Desktop/releases)
+- [Choose your platform on utterlane.app](https://utterlane.app/download/)
 - [Read the Android user guide](https://github.com/Utterlane/Utterlane/blob/main/docs/user-guide.md)
 - [Visit utterlane.app](https://utterlane.app)
 
